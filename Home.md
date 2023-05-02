@@ -7,7 +7,7 @@
 
 ## Content Page
 1. [Problem Summary](https://github.com/JC-JavaCoding/ReddamBattingSystem/wiki/1.-Problem-Summary)	
-2. Motivation and Research
+2. [Motivation and Research](https://github.com/JC-JavaCoding/ReddamBattingSystem/wiki/2.-Motivation-and-research)
 3. Specifications of program functionality	
 4. Specifications of interface	
 5. Specifications of help	

@@ -12,5 +12,5 @@
 4. [Specifications of Interface](https://github.com/JC-JavaCoding/ReddamBattingSystem/wiki/4.-Specifications-of-Interface)	
 5. [Specifications of Help](https://github.com/JC-JavaCoding/ReddamBattingSystem/wiki/6.-Specifications-of-help)	
 6. [Specifications of Permanent Data Storage](https://github.com/JC-JavaCoding/ReddamBattingSystem/wiki/6.-Specifications-of-permanent-data-storage)	
-7. Hardware and software requirements	
+7. [Hardware and Software Requirements](https://github.com/JC-JavaCoding/ReddamBattingSystem/wiki/7.-Hardware-and-software-requirements)	
 	

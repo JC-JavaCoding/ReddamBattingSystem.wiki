@@ -2,5 +2,5 @@
 
 ![](https://github.com/JC-JavaCoding/ReddamBattingSystem/blob/main/TeacherBattingProject/git/wiki/Images/Blue_Medkit.png)
 
-Developer:
- ![`Jan-Christiaan Jacobs`](https://gmail.com/mailto/janchristiaan.jacobs@gmail.com)
+#### Contact the Developer:
+ `Jan-Christiaan Jacobs` janchristiaan.jacobs@gmail.com 

@@ -6,7 +6,7 @@
  `Jan-Christiaan Jacobs` janchristiaan.jacobs@gmail.com 
 
 ## Content Page
-1. Problem summary	
+1. [Problem Summary](https://github.com/JC-JavaCoding/ReddamBattingSystem/wiki/1.-Problem-Summary)	
 2. Motivation and Research
 3. Specifications of program functionality	
 4. Specifications of interface	

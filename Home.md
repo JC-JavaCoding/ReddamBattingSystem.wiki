@@ -1,45 +1,30 @@
-<html>
-<body>
-IT PAT 
-Specification Document
-Batting Aid
+# Batting Aid Specification Document
 
+![](https://github.com/JC-JavaCoding/ReddamBattingSystem/blob/main/TeacherBattingProject/git/wiki/Images/Blue_Medkit.png)
 
-
-
-
-
-
-
-Name:
- [Jan-Christiaan Jacobs](mailto:janchristiaan.jacobs@reddam.house)
-Grade:
-12
-
-
-
-
-
-
-
+Developer:
+ ![Jan-Christiaan Jacobs](mailto:janchristiaan.jacobs@reddam.house)
 
 Content Page
-1. Problem summary	2
-What is the problem?	2
-Brief program Functionality	2
-Target users	2
-2. Motivation and Research	3
-2.1. Existing solution	3
-Reference:	3
-You can tell this app:	3
-Factors taken into account	3
-Outputs	3
-2.2. How my project will differ from the current available programs	4
-2.2.2. Inspiration	4
-3. Specifications of program functionality	5
-3.1. Teacher Manager specifications	5
-3.2. Batting Manager specifications	5
-3.3. User Manager specification	5
+1. Problem summary	
+> 1. What is the problem?
+> 2. Brief program Functionality
+> 3. Target users
+
+2. Motivation and Research
+> 1. Existing solution	
+>> 1. Reference:	
+>> 2. You can tell this app:	
+>> 3. Factors taken into account	
+>> 4. Outputs	
+
+> 2. How my project will differ from the current available programs	
+>> Inspiration	
+
+3. Specifications of program functionality	
+> 1. Teacher Manager specifications	
+> 2. Batting Manager specifications	
+> 3. User Manager specification	
 4. Specifications of interface	6
 4.1. Theme	6
 4.2. Font	6
